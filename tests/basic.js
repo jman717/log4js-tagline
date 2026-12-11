@@ -24,8 +24,6 @@ var tst1 = class test1 {
     let t = this, fname = "basic.process"
     var hip = '123.45.678.910'
 
-    console.log(`jrm debug 111`)
-
     try {
       t.datadog = t.tagline.init({
         "datadog": {
